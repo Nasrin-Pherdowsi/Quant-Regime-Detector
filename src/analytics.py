@@ -75,3 +75,4 @@ class QuantitativeMetricsCalculator:
             matrix_df.at[year, col_name] = float(val)
             
         return matrix_df.fillna(0.0).astype(float)
+    
